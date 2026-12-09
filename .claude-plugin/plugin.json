@@ -1,0 +1,29 @@
+{
+  "name": "dbgorilla",
+  "displayName": "DBGorilla",
+  "version": "0.1.0",
+  "description": "Evidence from your data infrastructure: topology, workload, session activity, query plans, and what-if tests on an isolated clone.",
+  "author": {
+    "name": "DBGorilla",
+    "url": "https://www.dbgorilla.com"
+  },
+  "homepage": "https://www.dbgorilla.com/docs/integrations/mcp-client/",
+  "repository": "https://github.com/dbgorilla/dbgorilla-plugins",
+  "license": "MIT",
+  "keywords": [
+    "postgresql",
+    "postgres",
+    "mysql",
+    "sqlserver",
+    "cassandra",
+    "clickhouse",
+    "kafka",
+    "database",
+    "performance"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.dbgorilla.com/docs/integrations/mcp-client/",
+  "supportUrl": "https://www.dbgorilla.com/contact-support",
+  "privacyPolicyUrl": "https://www.dbgorilla.com/legal/privacy",
+  "termsOfServiceUrl": "https://www.dbgorilla.com/legal/terms"
+}

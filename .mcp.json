@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dbgorilla": {
+      "type": "http",
+      "url": "https://app.dbgorilla.com/mcp/readonly"
+    }
+  }
+}

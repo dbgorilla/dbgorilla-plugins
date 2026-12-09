@@ -1,0 +1,11 @@
+{
+  "name": "dbgorilla",
+  "version": "0.1.0",
+  "description": "Evidence from your data infrastructure: topology, workload, session activity, query plans, and what-if tests on an isolated clone.",
+  "mcpServers": {
+    "dbgorilla": {
+      "httpUrl": "https://app.dbgorilla.com/mcp/readonly"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

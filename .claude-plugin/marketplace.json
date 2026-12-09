@@ -1,0 +1,15 @@
+{
+  "name": "dbgorilla",
+  "description": "DBGorilla plugins",
+  "owner": {
+    "name": "DBGorilla",
+    "url": "https://www.dbgorilla.com"
+  },
+  "plugins": [
+    {
+      "name": "dbgorilla",
+      "source": "./",
+      "description": "Evidence from your data infrastructure: topology, workload, session activity, query plans, and what-if tests on an isolated clone."
+    }
+  ]
+}
